@@ -2,12 +2,19 @@
 
 Read `BRIEF.md` before working on the site: it describes the pages, content and visual identity.
 
+Change requests live in `docs/requests/`: read the latest one when asked to implement changes.
+
 Website for the Capítulo Estudiantil UD de Acolfísica (student chapter), published on GitHub Pages.
 
 ## Stack
 
 - Static site in plain HTML and CSS. No frameworks, build tools or dependencies.
-- JavaScript is allowed only in `js/i18n.js` (language switch) and `js/theme.js` (light/dark theme switch).
+- JavaScript is allowed only in `js/i18n.js` (language switch), `js/theme.js` (light/dark theme switch), `js/members.js` (members) and `js/events.js` (events). Keep these files small and without libraries.
+
+## Data
+
+- Members and events live in `data/members.json` and `data/events.json` and are rendered by JavaScript.
+- Never add emails or phone numbers to data files: the repository is public.
 
 ## Styles
 
