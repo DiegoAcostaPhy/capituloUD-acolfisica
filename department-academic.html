@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title.dept.academic">Departamento Académico · Capítulo Estudiantil UD de Acolfísica</title>
   <meta name="description" content="Departamento Académico: descripción, equipo y eventos.">
+  <link rel="icon" href="assets/img/logos/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/logos/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Montserrat:wght@400;500;700&amp;display=swap">
@@ -12,6 +14,8 @@
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/theme.js"></script>
   <script src="js/i18n.js" defer></script>
+  <script src="js/members.js" defer></script>
+  <script src="js/events.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
@@ -19,7 +23,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="Ir al inicio" data-i18n-attr="aria-label:a11y.home">
-      <img src="assets/img/logos/ud-chapter-horizontal-w.svg" alt="Logo del Capítulo Estudiantil UD de Acolfísica" data-i18n-attr="alt:alt.chapter" width="142" height="44">
+      <img src="assets/img/logos/ud-chapter-horizontal-w.svg" alt="Logo del Capítulo Estudiantil UD de Acolfísica" data-i18n-attr="alt:alt.chapter" width="232" height="72">
     </a>
     <div class="header-controls">
       <button type="button" class="icon-btn lang-toggle" data-lang-toggle aria-label="Ver el sitio en inglés" data-i18n-attr="aria-label:a11y.lang"><span data-i18n="lang.toggle">EN</span></button>
@@ -53,8 +57,8 @@
   <div class="container">
     <div class="prose">
       <h2 data-i18n="dept.about">Sobre el departamento</h2>
-      <!-- TBD: department description -->
-      <p data-i18n="dept.placeholder">Aquí irá una descripción más completa del departamento: sus objetivos, sus actividades habituales y cómo participar en ellas.</p>
+      <!-- From the statutes, article 15 -->
+      <p data-i18n="dept.academic.long">Fortalece la formación académica y fomenta el intercambio de conocimientos, consolidando una comunidad comprometida con la excelencia científica.</p>
     </div>
   </div>
 </section>
@@ -62,83 +66,15 @@
 <section class="section section--alt">
   <div class="container">
     <h2 data-i18n="dept.team">Equipo</h2>
-    <!-- TBD: real coordinators and members -->
-    <div class="grid grid--people">
-      <article class="card profile-card">
-        <!-- Photo: assets/img/team/<name>.jpg — replace the placeholder with
-             <img class="profile-photo" src="assets/img/team/<name>.jpg" alt="" width="192" height="192" loading="lazy"> -->
-        <div class="profile-photo profile-photo--placeholder" aria-hidden="true">NA</div>
-        <h3 class="profile-name" data-i18n="team.placeholderName">Nombre Apellido</h3>
-        <p class="profile-role" data-i18n="role.coordinator">Coordinación</p>
-        <p class="profile-meta" data-i18n="dept.academic.short">Académico</p>
-        <p class="profile-meta" data-i18n="program.physics">Física</p>
-      </article>
-      <article class="card profile-card">
-        <!-- Photo: assets/img/team/<name>.jpg — replace the placeholder with
-             <img class="profile-photo" src="assets/img/team/<name>.jpg" alt="" width="192" height="192" loading="lazy"> -->
-        <div class="profile-photo profile-photo--placeholder" aria-hidden="true">NA</div>
-        <h3 class="profile-name" data-i18n="team.placeholderName">Nombre Apellido</h3>
-        <p class="profile-role" data-i18n="role.vicecoordinator">Vicecoordinación</p>
-        <p class="profile-meta" data-i18n="dept.academic.short">Académico</p>
-        <p class="profile-meta" data-i18n="program.teaching">Licenciatura en Física</p>
-      </article>
-      <article class="card profile-card">
-        <!-- Photo: assets/img/team/<name>.jpg — replace the placeholder with
-             <img class="profile-photo" src="assets/img/team/<name>.jpg" alt="" width="192" height="192" loading="lazy"> -->
-        <div class="profile-photo profile-photo--placeholder" aria-hidden="true">NA</div>
-        <h3 class="profile-name" data-i18n="team.placeholderName">Nombre Apellido</h3>
-        <p class="profile-role" data-i18n="role.member">Integrante</p>
-        <p class="profile-meta" data-i18n="dept.academic.short">Académico</p>
-        <p class="profile-meta" data-i18n="program.physics">Física</p>
-      </article>
-      <article class="card profile-card">
-        <!-- Photo: assets/img/team/<name>.jpg — replace the placeholder with
-             <img class="profile-photo" src="assets/img/team/<name>.jpg" alt="" width="192" height="192" loading="lazy"> -->
-        <div class="profile-photo profile-photo--placeholder" aria-hidden="true">NA</div>
-        <h3 class="profile-name" data-i18n="team.placeholderName">Nombre Apellido</h3>
-        <p class="profile-role" data-i18n="role.member">Integrante</p>
-        <p class="profile-meta" data-i18n="dept.academic.short">Académico</p>
-        <p class="profile-meta" data-i18n="program.teaching">Licenciatura en Física</p>
-      </article>
-    </div>
+    <!-- People come from data/members.json -->
+    <div class="team-row" data-members="academic"><noscript><p class="text-muted">Activa JavaScript para ver esta información.</p></noscript></div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <h2 data-i18n="dept.events">Eventos del departamento</h2>
-    <div class="grid">
-      <article class="card event-card">
-        <!-- Flyer (4:5): assets/img/events/academic/2025-11-12-velandia-black-holes.jpg
-             Replace the placeholder below with:
-             <img class="event-flyer" src="assets/img/events/academic/2025-11-12-velandia-black-holes.jpg" alt="" width="800" height="1000" loading="lazy"> -->
-        <div class="event-flyer event-flyer--placeholder" aria-hidden="true"><span data-i18n="event.flyer">Flyer próximamente</span></div>
-        <div class="event-body">
-          <!-- TBD: confirm organizing department -->
-          <a class="tag" href="department-academic.html" data-i18n="dept.academic.short">Académico</a>
-          <h3 class="event-title" data-i18n="event.velandia.title">Charla: «Movimiento de partículas con espín alrededor de un agujero negro en un halo de materia oscura»</h3>
-          <p class="event-meta"><time datetime="2025-11-12" data-i18n="event.velandia.date">12 de noviembre de 2025</time><span aria-hidden="true">·</span><span data-i18n="event.velandia.place">Universidad ECCI, edificio Crisanto Luque</span></p>
-          <p class="event-desc" data-i18n="event.velandia.desc">Con el Padre Nelson Velandia, SJ, doctor en Física.</p>
-          <!-- TBD: link to the Instagram post or recording -->
-          <a class="event-link" href="https://www.instagram.com/capitudestudiantil/" target="_blank" rel="noopener" data-i18n="event.instagram">Más en Instagram</a>
-        </div>
-      </article>
-      <article class="card event-card">
-        <!-- Flyer (4:5): assets/img/events/academic/YYYY-MM-DD-la-fisica-se-pone-en-escena.jpg
-             Replace the placeholder below with:
-             <img class="event-flyer" src="assets/img/events/academic/YYYY-MM-DD-la-fisica-se-pone-en-escena.jpg" alt="" width="800" height="1000" loading="lazy"> -->
-        <div class="event-flyer event-flyer--placeholder" aria-hidden="true"><span data-i18n="event.flyer">Flyer próximamente</span></div>
-        <div class="event-body">
-          <!-- TBD: confirm organizing department -->
-          <a class="tag" href="department-academic.html" data-i18n="dept.academic.short">Académico</a>
-          <h3 class="event-title" data-i18n="event.escena.title">Ciclo de charlas «La Física se pone en escena»</h3>
-          <p class="event-meta"><!-- TBD: date --><span data-i18n="event.dateTbd">Fecha por confirmar</span><span aria-hidden="true">·</span><span data-i18n="event.placeTbd">Lugar por confirmar</span></p>
-          <p class="event-desc" data-i18n="event.escena.desc">Estudiantes presentan su investigación; por ejemplo, Zaudí Gómez con «El rol del efecto Casimir como modelo físico para la organización de membranas lipídicas».</p>
-          <!-- TBD: link to the Instagram post or recording -->
-          <a class="event-link" href="https://www.instagram.com/capitudestudiantil/" target="_blank" rel="noopener" data-i18n="event.instagram">Más en Instagram</a>
-        </div>
-      </article>
-    </div>
+    <div class="series-list" data-events="series" data-department="academic"><noscript><p class="text-muted">Activa JavaScript para ver esta información.</p></noscript></div>
     <a class="back-link" href="departments.html" data-i18n="dept.back">← Todos los departamentos</a>
   </div>
 </section>
@@ -148,31 +84,23 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="footer-logos">
-          <img src="assets/img/logos/ud-chapter-horizontal-w.svg" alt="Logo del Capítulo Estudiantil UD de Acolfísica" data-i18n-attr="alt:alt.chapter" width="142" height="44" loading="lazy">
-          <img src="assets/img/logos/acolfisica-w.webp" alt="Logo de Acolfísica" data-i18n-attr="alt:alt.acolfisica" width="461" height="142" loading="lazy">
-          <img src="assets/img/logos/udistrital-w.png" alt="Escudo de la Universidad Distrital Francisco José de Caldas" data-i18n-attr="alt:alt.ud" width="800" height="251" loading="lazy">
-        </div>
+        <a class="footer-logo" href="index.html" aria-label="Ir al inicio" data-i18n-attr="aria-label:a11y.home">
+          <img src="assets/img/logos/ud-chapter-horizontal-w.svg" alt="Logo del Capítulo Estudiantil UD de Acolfísica" data-i18n-attr="alt:alt.chapter" width="290" height="90" loading="lazy">
+        </a>
         <p class="footer-about" data-i18n="chapter.about">Capítulo estudiantil de la Asociación Colombiana de Ciencias Físicas (Acolfísica) en la Universidad Distrital Francisco José de Caldas.</p>
       </div>
       <div>
         <h2 data-i18n="footer.follow">Síguenos</h2>
         <ul class="footer-list">
           <li><a href="https://www.instagram.com/capitudestudiantil/" target="_blank" rel="noopener">Instagram @capitudestudiantil</a></li>
-          <!-- TBD: Facebook URL -->
-          <li class="pending">Facebook <span data-i18n="footer.soon">(próximamente)</span></li>
-          <!-- TBD: X (Twitter) URL -->
-          <li class="pending">X (Twitter) <span data-i18n="footer.soon">(próximamente)</span></li>
-          <!-- TBD: YouTube URL -->
-          <li class="pending">YouTube <span data-i18n="footer.soon">(próximamente)</span></li>
+          <li><a href="https://x.com/Capitudestu" target="_blank" rel="noopener">X @Capitudestu</a></li>
+          <li><a href="https://www.youtube.com/@CapítuloEstudiantilUD" target="_blank" rel="noopener">YouTube @CapítuloEstudiantilUD</a></li>
         </ul>
       </div>
       <div>
         <h2 data-i18n="footer.contact">Contacto</h2>
         <ul class="footer-list">
-          <!-- TBD: contact email -->
-          <li class="pending"><span data-i18n="footer.email">Correo electrónico por definir</span></li>
-          <li><a href="https://www.instagram.com/capitudestudiantil/" target="_blank" rel="noopener" data-i18n="footer.dm">Escríbenos por Instagram</a></li>
+          <li><a href="mailto:capiestudiantil@gmail.com">capiestudiantil@gmail.com</a></li>
         </ul>
       </div>
       <div>

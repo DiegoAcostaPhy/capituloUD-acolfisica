@@ -14,6 +14,8 @@ Website for the Capítulo Estudiantil UD de Acolfísica (student chapter), publi
 ## Data
 
 - Members and events live in `data/members.json` and `data/events.json` and are rendered by JavaScript.
+- Texts in data files that need translation use `{ "es": "...", "en": "..." }`. Names of people are not translated.
+- Pages must still show the header, footer and static text without JavaScript.
 - Never add emails or phone numbers to data files: the repository is public.
 
 ## Styles
@@ -25,7 +27,7 @@ Website for the Capítulo Estudiantil UD de Acolfísica (student chapter), publi
 ## Internationalization
 
 - Translatable elements use the `data-i18n` attribute.
-- Translations live in `lang/es.json` and `lang/en.json`.
+- Translations live in `lang/es.json` and `lang/en.json` (texts in data files carry their own, see Data).
 - Spanish is the default language and is written directly in the HTML; English is loaded from `lang/en.json`.
 
 ## Conventions

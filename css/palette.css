@@ -79,9 +79,9 @@
 
 /* Dark theme: set data-theme="dark" on <html> (js/theme.js) */
 [data-theme="dark"] {
-  --color-bg: var(--space-950);
-  --color-surface: var(--space-900);
-  --color-border: var(--space-700);
+  --color-bg: #17162e;
+  --color-surface: #221f40;
+  --color-border: #36325a;
   --color-text: var(--space-100);
   --color-text-muted: var(--space-300);
   --color-heading: var(--violet-200);

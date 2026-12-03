@@ -14,6 +14,32 @@
   var SUPPORTED = ['es', 'en'];
   var cache = {};
   var current = DEFAULT_LANG;
+  var labels = null;
+  var listeners = [];
+  var request = 0;
+
+  // Small API for js/members.js and js/events.js.
+  window.siteI18n = {
+    lang: function () { return current; },
+    t: function (key) { return (labels && labels[key]) || key; },
+    // Text from data files: a plain string or { "es": "...", "en": "..." }.
+    pick: function (value) {
+      if (value && typeof value === 'object') {
+        return value[current] || value[DEFAULT_LANG] || '';
+      }
+      return value || '';
+    },
+    // Calls fn once labels are loaded and again on every language change.
+    onChange: function (fn) {
+      listeners.push(fn);
+      if (labels) { fn(); }
+    }
+  };
+
+  function notify(dict) {
+    labels = dict;
+    listeners.forEach(function (fn) { fn(); });
+  }
 
   function getStored() {
     try {
@@ -70,20 +96,34 @@
   }
 
   function setLang(lang) {
+    var id = ++request;
     return load(lang).then(function (dict) {
+      if (id !== request) { return; } // a newer click won
       apply(dict, lang);
       current = lang;
       store(lang);
+      notify(dict);
     }).catch(function (error) {
       // Keep the current text if a translation file cannot be loaded.
       console.warn(error);
+      if (!labels && lang !== DEFAULT_LANG) { loadDefault(); }
     });
+  }
+
+  // Spanish text is already in the HTML: only the labels for the other scripts are needed.
+  function loadDefault() {
+    var id = request;
+    load(DEFAULT_LANG).then(function (dict) {
+      if (id === request) { notify(dict); }
+    }).catch(function (error) { console.warn(error); });
   }
 
   function init() {
     var stored = getStored();
     if (stored && stored !== DEFAULT_LANG) {
       setLang(stored);
+    } else {
+      loadDefault();
     }
 
     var button = document.querySelector('[data-lang-toggle]');

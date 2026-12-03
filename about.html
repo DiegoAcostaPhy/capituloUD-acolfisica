@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title.about">Nosotros · Capítulo Estudiantil UD de Acolfísica</title>
   <meta name="description" content="Misión, visión, historia y estatutos del Capítulo Estudiantil UD de Acolfísica.">
+  <link rel="icon" href="assets/img/logos/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/logos/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Montserrat:wght@400;500;700&amp;display=swap">
@@ -12,6 +14,7 @@
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/theme.js"></script>
   <script src="js/i18n.js" defer></script>
+  <script src="js/members.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
@@ -19,7 +22,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html" aria-label="Ir al inicio" data-i18n-attr="aria-label:a11y.home">
-      <img src="assets/img/logos/ud-chapter-horizontal-w.svg" alt="Logo del Capítulo Estudiantil UD de Acolfísica" data-i18n-attr="alt:alt.chapter" width="142" height="44">
+      <img src="assets/img/logos/ud-chapter-horizontal-w.svg" alt="Logo del Capítulo Estudiantil UD de Acolfísica" data-i18n-attr="alt:alt.chapter" width="232" height="72">
     </a>
     <div class="header-controls">
       <button type="button" class="icon-btn lang-toggle" data-lang-toggle aria-label="Ver el sitio en inglés" data-i18n-attr="aria-label:a11y.lang"><span data-i18n="lang.toggle">EN</span></button>
@@ -51,24 +54,82 @@
 
 <section class="section">
   <div class="container">
-    <div class="prose">
-      <!-- TBD: mission and vision texts exist; replace these placeholders -->
-      <h2 data-i18n="about.mission.title">Misión</h2>
-      <p data-i18n="about.mission.text">Texto de la misión del capítulo por publicar. Aquí se explicará el propósito del capítulo y a quién sirve.</p>
-      <h2 data-i18n="about.vision.title">Visión</h2>
-      <p data-i18n="about.vision.text">Texto de la visión del capítulo por publicar. Aquí se describirá hacia dónde quiere llegar el capítulo en los próximos años.</p>
-      <h2 data-i18n="about.history.title">Historia</h2>
-      <p data-i18n="about.history.text">El capítulo fue fundado el 4 de julio de 2025 por estudiantes de la Universidad Distrital Francisco José de Caldas con el fin de crear un espacio para compartir la física dentro y fuera del aula.</p>
-      <h2 data-i18n="about.acol.title">Relación con Acolfísica</h2>
-      <p data-i18n="about.acol.text">Somos un capítulo estudiantil de Acolfísica, la Asociación Colombiana de Ciencias Físicas. Desarrollamos actividades en la Universidad Distrital en nombre de la asociación.</p>
-      <h2 data-i18n="about.iaps.title">Membresía en IAPS</h2>
-      <p data-i18n="about.iaps.text">El capítulo está en proceso de afiliación a la International Association of Physics Students (IAPS), que reúne a estudiantes de física de todo el mundo.</p>
-      <h2 data-i18n="about.statutes.title">Estatutos</h2>
-      <p data-i18n="about.statutes.text">Los estatutos definen los cargos del capítulo y la forma en que se eligen las personas que los ocupan.</p>
-      <!-- TBD: add assets/docs/statutes.pdf and replace this line with
-           <a class="btn btn-primary" href="assets/docs/statutes.pdf">…</a> -->
-      <p class="text-muted" data-i18n="about.statutes.soon">Documento PDF disponible próximamente.</p>
+    <div class="grid grid--about">
+      <article class="card">
+        <!-- Written from the objectives in the statutes, article 2 -->
+        <h2 data-i18n="about.mission.title">Misión</h2>
+        <p data-i18n="about.mission.text">Promover el conocimiento de las ciencias físicas entre las comunidades estudiantiles y locales, y el desarrollo académico, científico y profesional de nuestros miembros. Para ello facilitamos la comunicación entre estudiantes, profesorado y administración, creamos redes con Acolfísica y sus organizaciones estudiantiles, y damos a conocer oportunidades de posgrado.</p>
+      </article>
+      <article class="card">
+        <!-- DRAFT: not in the chapter documents; to be reviewed by the chapter -->
+        <h2 data-i18n="about.vision.title">Visión</h2>
+        <p data-i18n="about.vision.text">Ser una comunidad estudiantil que acerque la física a la universidad y a la sociedad, conectada con otras organizaciones de física, y en la que sus miembros encuentren espacios para crecer académica, científica y profesionalmente.</p>
+      </article>
+      <article class="card">
+        <h2 data-i18n="about.history.title">Historia</h2>
+        <p data-i18n="about.history.text">El capítulo fue fundado el 4 de julio de 2025 como capítulo estudiantil de Acolfísica en la Universidad Distrital Francisco José de Caldas. Su trabajo se organiza en cuatro departamentos: Divulgación Científica, Académico, Proyección Profesional y Política Científica.</p>
+      </article>
+      <article class="card">
+        <h2 data-i18n="about.acol.title">Relación con Acolfísica</h2>
+        <p data-i18n="about.acol.text">Somos un capítulo estudiantil de Acolfísica, la Asociación Colombiana de Ciencias Físicas. Desarrollamos actividades en la Universidad Distrital en nombre de la asociación.</p>
+      </article>
+      <article class="card">
+        <h2 data-i18n="about.iaps.title">Membresía en IAPS</h2>
+        <p data-i18n="about.iaps.text">El capítulo está en proceso de afiliación a la International Association of Physics Students (IAPS), que reúne a estudiantes de física de todo el mundo.</p>
+      </article>
+      <article class="card">
+        <h2 data-i18n="about.statutes.title">Estatutos</h2>
+        <p data-i18n="about.statutes.text">Los estatutos definen los cargos del capítulo y la forma en que se eligen las personas que los ocupan.</p>
+      </article>
     </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <h2 data-i18n="about.org.title">Estructura organizativa</h2>
+    <ul class="prose">
+      <li data-i18n="about.org.assembly">La Asamblea de Miembros es el máximo órgano de decisión. La integran todos los miembros activos.</li>
+      <li data-i18n="about.org.board">La Junta Directiva dirige y administra el capítulo. La Asamblea la elige cada año.</li>
+      <li data-i18n="about.org.council">El Consejo de Departamentos coordina el trabajo de los departamentos. Lo forman la presidencia, la vicepresidencia, que lo preside, y las coordinaciones.</li>
+      <li data-i18n="about.org.committees">Los comités y comisiones son grupos temporales creados para una tarea específica.</li>
+      <li data-i18n="about.org.advisor">El Docente Consejero asesora al capítulo y lo conecta con la universidad y Acolfísica.</li>
+    </ul>
+    <!-- Organization chart: boxes are static, names come from data/members.json -->
+    <div class="org">
+      <div class="org-cell org-cell--root"><div class="org-box org-box--main"><strong data-i18n="org.chapter">Capítulo Estudiantil UD de Acolfísica</strong></div></div>
+      <ul class="org-level org-level--two">
+        <li class="org-cell org-cell--board"><div class="org-box org-box--main"><strong data-i18n="team.board">Junta directiva</strong></div></li>
+        <li class="org-cell org-cell--assembly"><div class="org-box org-box--main"><strong data-i18n="org.assembly">Asamblea de Miembros</strong></div></li>
+      </ul>
+      <ul class="org-level org-level--five">
+        <li class="org-cell"><div class="org-box"><strong data-i18n="role.treasurer">Tesorería</strong><span data-org="board:treasurer"></span></div></li>
+        <li class="org-cell"><div class="org-box"><strong data-i18n="role.vicepresident">Vicepresidencia</strong><span data-org="board:vice-president"></span></div></li>
+        <li class="org-cell"><div class="org-box"><strong data-i18n="role.president">Presidencia</strong><span data-org="board:president"></span></div></li>
+        <li class="org-cell"><div class="org-box"><strong data-i18n="role.secretary">Secretaría</strong><span data-org="board:secretary"></span></div></li>
+        <li class="org-cell"><div class="org-box"><strong data-i18n="role.facultyadvisor">Docente Consejero</strong><span data-org="board:faculty-advisor"></span></div></li>
+      </ul>
+      <div class="org-cell org-cell--council"><div class="org-box org-box--main"><strong data-i18n="org.council">Consejo de Departamentos</strong></div></div>
+      <ul class="org-level org-level--four">
+        <li class="org-cell"><div class="org-box"><strong data-i18n="dept.academic.name">Departamento Académico</strong></div><div class="org-box"><strong data-i18n="role.coordinator">Coordinación</strong><span data-org="academic:coordinator"></span></div><div class="org-box"><span data-i18n="org.members">Miembros del departamento</span></div></li>
+        <li class="org-cell"><div class="org-box"><strong data-i18n="dept.outreach.name">Departamento de Divulgación Científica</strong></div><div class="org-box"><strong data-i18n="role.coordinator">Coordinación</strong><span data-org="outreach:coordinator"></span></div><div class="org-box"><span data-i18n="org.members">Miembros del departamento</span></div></li>
+        <li class="org-cell"><div class="org-box"><strong data-i18n="dept.professional.name">Departamento de Proyección Profesional</strong></div><div class="org-box"><strong data-i18n="role.coordinator">Coordinación</strong><span data-org="professional:coordinator"></span></div><div class="org-box"><span data-i18n="org.members">Miembros del departamento</span></div></li>
+        <li class="org-cell"><div class="org-box"><strong data-i18n="dept.policy.name">Departamento de Política Científica</strong></div><div class="org-box"><strong data-i18n="role.coordinator">Coordinación</strong><span data-org="policy:coordinator"></span></div><div class="org-box"><span data-i18n="org.members">Miembros del departamento</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 data-i18n="about.docs.title">Documentos</h2>
+    <p data-i18n="about.docs.text">Documentos del capítulo en PDF, en español.</p>
+    <ul class="doc-list">
+      <li><a class="card doc-link" href="assets/docs/estatuto-general.pdf"><span data-i18n="about.docs.statute">Estatuto General (versión 2.0)</span><small>PDF</small></a></li>
+      <li><a class="card doc-link" href="assets/docs/reglamento-capitulo.pdf"><span data-i18n="about.docs.rules">Reglamento del Capítulo</span><small>PDF</small></a></li>
+      <li><a class="card doc-link" href="assets/docs/manual-funciones-gobierno.pdf"><span data-i18n="about.docs.manual">Manual de Funciones y Gobierno</span><small>PDF</small></a></li>
+      <li><a class="card doc-link" href="assets/docs/reglamento-votaciones.pdf"><span data-i18n="about.docs.voting">Reglamento de votación democrática</span><small>PDF</small></a></li>
+    </ul>
   </div>
 </section>
 </main>
@@ -77,31 +138,23 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="footer-logos">
-          <img src="assets/img/logos/ud-chapter-horizontal-w.svg" alt="Logo del Capítulo Estudiantil UD de Acolfísica" data-i18n-attr="alt:alt.chapter" width="142" height="44" loading="lazy">
-          <img src="assets/img/logos/acolfisica-w.webp" alt="Logo de Acolfísica" data-i18n-attr="alt:alt.acolfisica" width="461" height="142" loading="lazy">
-          <img src="assets/img/logos/udistrital-w.png" alt="Escudo de la Universidad Distrital Francisco José de Caldas" data-i18n-attr="alt:alt.ud" width="800" height="251" loading="lazy">
-        </div>
+        <a class="footer-logo" href="index.html" aria-label="Ir al inicio" data-i18n-attr="aria-label:a11y.home">
+          <img src="assets/img/logos/ud-chapter-horizontal-w.svg" alt="Logo del Capítulo Estudiantil UD de Acolfísica" data-i18n-attr="alt:alt.chapter" width="290" height="90" loading="lazy">
+        </a>
         <p class="footer-about" data-i18n="chapter.about">Capítulo estudiantil de la Asociación Colombiana de Ciencias Físicas (Acolfísica) en la Universidad Distrital Francisco José de Caldas.</p>
       </div>
       <div>
         <h2 data-i18n="footer.follow">Síguenos</h2>
         <ul class="footer-list">
           <li><a href="https://www.instagram.com/capitudestudiantil/" target="_blank" rel="noopener">Instagram @capitudestudiantil</a></li>
-          <!-- TBD: Facebook URL -->
-          <li class="pending">Facebook <span data-i18n="footer.soon">(próximamente)</span></li>
-          <!-- TBD: X (Twitter) URL -->
-          <li class="pending">X (Twitter) <span data-i18n="footer.soon">(próximamente)</span></li>
-          <!-- TBD: YouTube URL -->
-          <li class="pending">YouTube <span data-i18n="footer.soon">(próximamente)</span></li>
+          <li><a href="https://x.com/Capitudestu" target="_blank" rel="noopener">X @Capitudestu</a></li>
+          <li><a href="https://www.youtube.com/@CapítuloEstudiantilUD" target="_blank" rel="noopener">YouTube @CapítuloEstudiantilUD</a></li>
         </ul>
       </div>
       <div>
         <h2 data-i18n="footer.contact">Contacto</h2>
         <ul class="footer-list">
-          <!-- TBD: contact email -->
-          <li class="pending"><span data-i18n="footer.email">Correo electrónico por definir</span></li>
-          <li><a href="https://www.instagram.com/capitudestudiantil/" target="_blank" rel="noopener" data-i18n="footer.dm">Escríbenos por Instagram</a></li>
+          <li><a href="mailto:capiestudiantil@gmail.com">capiestudiantil@gmail.com</a></li>
         </ul>
       </div>
       <div>

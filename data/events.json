@@ -1,0 +1,113 @@
+[
+  {
+    "id": "debate-ley-nuclear",
+    "department": "policy",
+    "title": { "es": "Concurso de debate «Ley Nuclear Colombiana»", "en": "Debate contest “Colombian Nuclear Law”" },
+    "description": {
+      "es": "Concurso de debate en el marco del foro «Átomos para la vida», organizado junto con Acolfísica y otros grupos.",
+      "en": "A debate contest within the forum “Átomos para la vida” (Atoms for Life), organized with Acolfísica and other groups."
+    },
+    "speaker": null,
+    "date": "2026-05-20",
+    "time": null,
+    "place": { "es": "Modalidad híbrida", "en": "Hybrid (in person and online)" },
+    "flyer": "assets/img/events/policy/2026-05-20-debate-ley-nuclear.jpg",
+    "link": null
+  },
+  {
+    "id": "hablemos-de-fisica",
+    "department": "outreach",
+    "title": { "es": "Hablemos de Física", "en": "Let’s Talk Physics" },
+    "description": {
+      "es": "Serie de charlas con personas invitadas que comparten su experiencia en la física.",
+      "en": "A series of talks with guests who share their experience in physics."
+    },
+    "talks": [
+      {
+        "title": {
+          "es": "Experiencia en el lanzamiento de Artemis II desde el Centro Espacial Kennedy",
+          "en": "Experience at the Artemis II launch from the Kennedy Space Center"
+        },
+        "speaker": "Mauricio Medina Montañez",
+        "date": "2026-04-22",
+        "time": null,
+        "place": null,
+        "description": {
+          "es": "Segunda charla de la serie, con el astrónomo del Planetario Yawa (Cali). En alianza con Rato Astronómico.",
+          "en": "Second talk of the series, with the astronomer from Planetario Yawa (Cali). In partnership with Rato Astronómico."
+        },
+        "flyer": "assets/img/events/outreach/2026-04-22-artemis-ii.jpg",
+        "link": null
+      }
+    ]
+  },
+  {
+    "id": "velandia-agujero-negro",
+    "department": "academic",
+    "title": {
+      "es": "Charla: «Movimiento de partículas con espín alrededor de un agujero negro en un halo de materia oscura»",
+      "en": "Talk: “Motion of spinning particles around a black hole in a dark matter halo”"
+    },
+    "description": { "es": "Charla con un doctor en Física.", "en": "A talk by a PhD in Physics." },
+    "speaker": "Padre Nelson Velandia, SJ",
+    "date": "2025-11-12",
+    "time": null,
+    "place": { "es": "Universidad ECCI, edificio Crisanto Luque", "en": "Universidad ECCI, Crisanto Luque building" },
+    "flyer": "assets/img/events/academic/2025-11-12-velandia-black-holes.jpg",
+    "link": null
+  },
+  {
+    "id": "la-fisica-se-pone-en-escena",
+    "department": "academic",
+    "title": { "es": "La Física se pone en escena", "en": "Physics Takes the Stage" },
+    "description": {
+      "es": "Ciclo de charlas en el que los estudiantes presentan su investigación.",
+      "en": "A series of talks where students present their research."
+    },
+    "talks": [
+      {
+        "title": {
+          "es": "El rol del efecto Casimir como modelo físico para la organización de membranas lipídicas",
+          "en": "The role of the Casimir effect as a physical model for the organization of lipid membranes"
+        },
+        "speaker": "Zaudí Gómez",
+        "date": null,
+        "time": null,
+        "place": null,
+        "description": { "es": "Charla estudiantil.", "en": "Student talk." },
+        "flyer": null,
+        "link": null
+      }
+    ]
+  },
+  {
+    "id": "tu-trabajo-merece-audiencia",
+    "department": "professional",
+    "title": { "es": "Convocatoria: «Tu trabajo merece audiencia»", "en": "Call for student talks: “Your Work Deserves an Audience”" },
+    "description": {
+      "es": "Invitación a estudiantes de física para compartir sus proyectos de grado.",
+      "en": "An invitation for physics students to share their thesis projects."
+    },
+    "speaker": null,
+    "date": null,
+    "time": null,
+    "place": null,
+    "flyer": null,
+    "link": null
+  },
+  {
+    "id": "cine-foro-brazil",
+    "department": "outreach",
+    "title": { "es": "Cine foro: «Brazil»", "en": "Film forum: “Brazil”" },
+    "description": {
+      "es": "Proyección de la película «Brazil» seguida de una conversación abierta.",
+      "en": "A screening of the film “Brazil” followed by an open discussion."
+    },
+    "speaker": null,
+    "date": null,
+    "time": null,
+    "place": null,
+    "flyer": null,
+    "link": null
+  }
+]
