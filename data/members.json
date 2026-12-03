@@ -1,0 +1,451 @@
+{
+  "_note": "Public data only. Never add emails or phone numbers: this repository is public. A person may appear in several groups. Photos and memojis are optional; if a file is missing, show initials. 'program' (e.g. Física, Licenciatura en Física) and 'bio' are still unknown.",
+  "board": [
+    {
+      "id": "laura-yeraldin-herrera-martinez",
+      "name": "Laura Yeraldin Herrera Martinez",
+      "role": "president",
+      "program": null,
+      "bio": null,
+      "photo": "assets/img/team/laura-yeraldin-herrera-martinez.jpg",
+      "memoji": "assets/img/team/laura-yeraldin-herrera-martinez-memoji.png"
+    },
+    {
+      "id": null,
+      "name": null,
+      "role": "vice-president",
+      "vacant": true
+    },
+    {
+      "id": "angie-carolina-sierra-zuniga",
+      "name": "Angie Carolina Sierra Zúñiga",
+      "role": "secretary",
+      "program": null,
+      "bio": null,
+      "photo": "assets/img/team/angie-carolina-sierra-zuniga.jpg",
+      "memoji": "assets/img/team/angie-carolina-sierra-zuniga-memoji.png"
+    },
+    {
+      "id": "sebastian-rodriguez-garcia",
+      "name": "Sebastian Rodriguez Garcia",
+      "role": "treasurer",
+      "program": null,
+      "bio": null,
+      "photo": "assets/img/team/sebastian-rodriguez-garcia.jpg",
+      "memoji": "assets/img/team/sebastian-rodriguez-garcia-memoji.png"
+    },
+    {
+      "id": "jose-alfonso-leyva",
+      "name": "José Alfonso Leyva",
+      "role": "faculty-advisor",
+      "program": null,
+      "bio": null,
+      "photo": "assets/img/team/jose-alfonso-leyva.jpg",
+      "memoji": "assets/img/team/jose-alfonso-leyva-memoji.png",
+      "title": "Prof."
+    }
+  ],
+  "departments": {
+    "academic": [
+      {
+        "id": "sergio-andres-carrasquilla-hernandez",
+        "name": "Sergio Andrés Carrasquilla Hernández",
+        "role": "coordinator",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/sergio-andres-carrasquilla-hernandez.jpg",
+        "memoji": "assets/img/team/sergio-andres-carrasquilla-hernandez-memoji.png"
+      },
+      {
+        "id": null,
+        "name": null,
+        "role": "vice-coordinator",
+        "vacant": true
+      },
+      {
+        "id": "camila-perez-angulo",
+        "name": "Camila Pérez Angulo",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/camila-perez-angulo.jpg",
+        "memoji": "assets/img/team/camila-perez-angulo-memoji.png"
+      },
+      {
+        "id": "julian-leonardo-avila-martinez",
+        "name": "Julian Leonardo Avila Martínez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/julian-leonardo-avila-martinez.jpg",
+        "memoji": "assets/img/team/julian-leonardo-avila-martinez-memoji.png"
+      },
+      {
+        "id": "cristian-camilo-martinez-cardenas",
+        "name": "Cristian Camilo Martínez Cárdenas",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/cristian-camilo-martinez-cardenas.jpg",
+        "memoji": "assets/img/team/cristian-camilo-martinez-cardenas-memoji.png"
+      },
+      {
+        "id": "angela-sofia-malagon-palomino",
+        "name": "Angela Sofia Malagon Palomino",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/angela-sofia-malagon-palomino.jpg",
+        "memoji": "assets/img/team/angela-sofia-malagon-palomino-memoji.png"
+      },
+      {
+        "id": "diego-alejandro-acosta-vega",
+        "name": "Diego Alejandro Acosta Vega",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/diego-alejandro-acosta-vega.jpg",
+        "memoji": "assets/img/team/diego-alejandro-acosta-vega-memoji.png"
+      },
+      {
+        "id": "jireth-alejandra-cuello-gamarra",
+        "name": "Jireth Alejandra Cuello Gamarra",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/jireth-alejandra-cuello-gamarra.jpg",
+        "memoji": "assets/img/team/jireth-alejandra-cuello-gamarra-memoji.png"
+      },
+      {
+        "id": "luna-maria-corredor-cardenas",
+        "name": "Luna María Corredor Cárdenas",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/luna-maria-corredor-cardenas.jpg",
+        "memoji": "assets/img/team/luna-maria-corredor-cardenas-memoji.png"
+      },
+      {
+        "id": "german-david-villamizar-acuna",
+        "name": "Germán David Villamizar Acuña",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/german-david-villamizar-acuna.jpg",
+        "memoji": "assets/img/team/german-david-villamizar-acuna-memoji.png"
+      },
+      {
+        "id": "mariana-isabel-velandia-rojas",
+        "name": "Mariana Isabel Velandia Rojas",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/mariana-isabel-velandia-rojas.jpg",
+        "memoji": "assets/img/team/mariana-isabel-velandia-rojas-memoji.png"
+      }
+    ],
+    "policy": [
+      {
+        "id": "jose-luis-zamora-alvarado",
+        "name": "Jose Luis Zamora Alvarado",
+        "role": "coordinator",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/jose-luis-zamora-alvarado.jpg",
+        "memoji": "assets/img/team/jose-luis-zamora-alvarado-memoji.png"
+      },
+      {
+        "id": null,
+        "name": null,
+        "role": "vice-coordinator",
+        "vacant": true
+      },
+      {
+        "id": "juan-sebastian-acuna-tellez",
+        "name": "Juan Sebastian Acuña Tellez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/juan-sebastian-acuna-tellez.jpg",
+        "memoji": "assets/img/team/juan-sebastian-acuna-tellez-memoji.png"
+      },
+      {
+        "id": "joshua-carrillo-torres",
+        "name": "Joshua Carrillo Torres",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/joshua-carrillo-torres.jpg",
+        "memoji": "assets/img/team/joshua-carrillo-torres-memoji.png"
+      },
+      {
+        "id": "nicolas-camilo-contreras-mendez",
+        "name": "Nicolas Camilo Contreras Mendez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/nicolas-camilo-contreras-mendez.jpg",
+        "memoji": "assets/img/team/nicolas-camilo-contreras-mendez-memoji.png"
+      },
+      {
+        "id": "juan-jose-escobar",
+        "name": "Juan José Escobar",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/juan-jose-escobar.jpg",
+        "memoji": "assets/img/team/juan-jose-escobar-memoji.png"
+      },
+      {
+        "id": "andres-felipe-guerra-rodriguez",
+        "name": "Andres Felipe Guerra Rodriguez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/andres-felipe-guerra-rodriguez.jpg",
+        "memoji": "assets/img/team/andres-felipe-guerra-rodriguez-memoji.png"
+      },
+      {
+        "id": "manuel-santiago-osorio-padilla",
+        "name": "Manuel Santiago Osorio Padilla",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/manuel-santiago-osorio-padilla.jpg",
+        "memoji": "assets/img/team/manuel-santiago-osorio-padilla-memoji.png"
+      },
+      {
+        "id": "sebastian-rodriguez-garcia",
+        "name": "Sebastian Rodriguez Garcia",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/sebastian-rodriguez-garcia.jpg",
+        "memoji": "assets/img/team/sebastian-rodriguez-garcia-memoji.png"
+      },
+      {
+        "id": "miguel-angel-molina",
+        "name": "Miguel Angel Molina",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/miguel-angel-molina.jpg",
+        "memoji": "assets/img/team/miguel-angel-molina-memoji.png"
+      },
+      {
+        "id": "brayan-andres-becerra-gomez",
+        "name": "Brayan Andres Becerra Gomez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/brayan-andres-becerra-gomez.jpg",
+        "memoji": "assets/img/team/brayan-andres-becerra-gomez-memoji.png"
+      },
+      {
+        "id": "samuel-homez",
+        "name": "Samuel Homez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/samuel-homez.jpg",
+        "memoji": "assets/img/team/samuel-homez-memoji.png"
+      }
+    ],
+    "professional": [
+      {
+        "id": "yerly-zaudi-gomez-contreras",
+        "name": "Yerly Zaudi Gomez Contreras",
+        "role": "coordinator",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/yerly-zaudi-gomez-contreras.jpg",
+        "memoji": "assets/img/team/yerly-zaudi-gomez-contreras-memoji.png"
+      },
+      {
+        "id": null,
+        "name": null,
+        "role": "vice-coordinator",
+        "vacant": true
+      },
+      {
+        "id": "laura-isabel-nieto-patarroyo",
+        "name": "Laura Isabel Nieto Patarroyo",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/laura-isabel-nieto-patarroyo.jpg",
+        "memoji": "assets/img/team/laura-isabel-nieto-patarroyo-memoji.png"
+      },
+      {
+        "id": "angie-carolina-sierra-zuniga",
+        "name": "Angie Carolina Sierra Zúñiga",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/angie-carolina-sierra-zuniga.jpg",
+        "memoji": "assets/img/team/angie-carolina-sierra-zuniga-memoji.png"
+      },
+      {
+        "id": "laura-viviana-oliveros-marin",
+        "name": "Laura Viviana Oliveros Marin",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/laura-viviana-oliveros-marin.jpg",
+        "memoji": "assets/img/team/laura-viviana-oliveros-marin-memoji.png"
+      },
+      {
+        "id": "juan-camilo-jimenez",
+        "name": "Juan Camilo Jimenez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/juan-camilo-jimenez.jpg",
+        "memoji": "assets/img/team/juan-camilo-jimenez-memoji.png"
+      },
+      {
+        "id": "laura-sofia-cardenas-urrego",
+        "name": "Laura Sofia Cardenas Urrego",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/laura-sofia-cardenas-urrego.jpg",
+        "memoji": "assets/img/team/laura-sofia-cardenas-urrego-memoji.png"
+      },
+      {
+        "id": "adriano-parada-ospina",
+        "name": "Adriano Parada Ospina",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/adriano-parada-ospina.jpg",
+        "memoji": "assets/img/team/adriano-parada-ospina-memoji.png"
+      },
+      {
+        "id": "cristian-camilo-martinez-cardenas",
+        "name": "Cristian Camilo Martínez Cárdenas",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/cristian-camilo-martinez-cardenas.jpg",
+        "memoji": "assets/img/team/cristian-camilo-martinez-cardenas-memoji.png"
+      },
+      {
+        "id": "david-santiago-rodriguez-ortiz",
+        "name": "David Santiago Rodriguez Ortiz",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/david-santiago-rodriguez-ortiz.jpg",
+        "memoji": "assets/img/team/david-santiago-rodriguez-ortiz-memoji.png"
+      },
+      {
+        "id": "juan-david-lopez-vargas",
+        "name": "Juan David López Vargas",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/juan-david-lopez-vargas.jpg",
+        "memoji": "assets/img/team/juan-david-lopez-vargas-memoji.png"
+      },
+      {
+        "id": "maria-alejandra-moreno-ramirez",
+        "name": "María Alejandra Moreno Ramírez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/maria-alejandra-moreno-ramirez.jpg",
+        "memoji": "assets/img/team/maria-alejandra-moreno-ramirez-memoji.png"
+      }
+    ],
+    "outreach": [
+      {
+        "id": "diego-alejandro-acosta-vega",
+        "name": "Diego Alejandro Acosta Vega",
+        "role": "coordinator",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/diego-alejandro-acosta-vega.jpg",
+        "memoji": "assets/img/team/diego-alejandro-acosta-vega-memoji.png"
+      },
+      {
+        "id": null,
+        "name": null,
+        "role": "vice-coordinator",
+        "vacant": true
+      },
+      {
+        "id": "juan-david-lopez-vargas",
+        "name": "Juan David López Vargas",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/juan-david-lopez-vargas.jpg",
+        "memoji": "assets/img/team/juan-david-lopez-vargas-memoji.png"
+      },
+      {
+        "id": "laura-cobos",
+        "name": "Laura Cobos",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/laura-cobos.jpg",
+        "memoji": "assets/img/team/laura-cobos-memoji.png"
+      },
+      {
+        "id": "sarah-nino-rojas",
+        "name": "Sarah Niño Rojas",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/sarah-nino-rojas.jpg",
+        "memoji": "assets/img/team/sarah-nino-rojas-memoji.png"
+      },
+      {
+        "id": "santiago-benitez-sanabria",
+        "name": "Santiago Benítez Sanabria",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/santiago-benitez-sanabria.jpg",
+        "memoji": "assets/img/team/santiago-benitez-sanabria-memoji.png"
+      },
+      {
+        "id": "nurek-auque-gomez",
+        "name": "Nurek Auque Gomez",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/nurek-auque-gomez.jpg",
+        "memoji": "assets/img/team/nurek-auque-gomez-memoji.png"
+      },
+      {
+        "id": "andres-felipe-torres-rivera",
+        "name": "Andres Felipe Torres Rivera",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/andres-felipe-torres-rivera.jpg",
+        "memoji": "assets/img/team/andres-felipe-torres-rivera-memoji.png"
+      },
+      {
+        "id": "cristian-camilo-martinez-cardenas",
+        "name": "Cristian Camilo Martínez Cárdenas",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/cristian-camilo-martinez-cardenas.jpg",
+        "memoji": "assets/img/team/cristian-camilo-martinez-cardenas-memoji.png"
+      },
+      {
+        "id": "leonardo-tovar-roncancio",
+        "name": "Leonardo Tovar Roncancio",
+        "role": "member",
+        "program": null,
+        "bio": null,
+        "photo": "assets/img/team/leonardo-tovar-roncancio.jpg",
+        "memoji": "assets/img/team/leonardo-tovar-roncancio-memoji.png"
+      }
+    ]
+  }
+}
